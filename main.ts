@@ -1,5 +1,6 @@
 // The Funniest Excuse for Skipping a Meeting
 // Writes one funny excuse for skipping a meeting to /output/entry.txt
+// Entry is 121 chars, inside the 200-char limit.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
